@@ -1,6 +1,6 @@
 ![Runtime Speech Recognizer Documentation](https://github.com/gtreshchev/RuntimeSpeechRecognizer/raw/main/Resources/Documentation/banner.jpg)
 
-Runtime Speech Recognizer is an open-source plugin that enables real-time, offline speech recognition. Based on Whisper OpenAI technology and supports multiple language models pre-selected in the plugin's settings.
+Runtime Speech Recognizer is an open-source plugin that enables real-time, offline speech recognition. Based on Whisper OpenAI technology, particularly whisper.cpp library, and supports multiple language models pre-selected in the plugin's settings.
 
 ## How to install
 There're two ways to install the plugin:
