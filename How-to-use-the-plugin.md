@@ -20,8 +20,10 @@ These examples demonstrate how to use the Runtime Speech Recognizer plugin with 
 
 ### Streaming audio input
 This example captures audio data from the microphone as a stream using the Capturable sound wave and passes it to the speech recognizer.
+
 ![](https://github.com/gtreshchev/RuntimeSpeechRecognizer/raw/main/Resources/Documentation/streaming_full_example.jpg)
 
 ### Non-streaming audio input
 This example imports audio data to the Imported sound wave and recognizes the full audio data once it has been imported.
+
 ![](https://github.com/gtreshchev/RuntimeSpeechRecognizer/raw/main/Resources/Documentation/nonstreaming_full_example.jpg)
