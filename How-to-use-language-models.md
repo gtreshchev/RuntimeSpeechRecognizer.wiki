@@ -5,7 +5,7 @@ https://huggingface.co/datasets/ggerganov/whisper.cpp
 
 https://ggml.ggerganov.com
 
-Alternatively, you can download the plugin with pre-installed language models. Up-to-date versions of the plugin with pre-included language models can be found [here](https://drive.google.com/drive/folders/1cyM9EQI4f-Qt4tnEwGUW9ah5AuUD1cXP?usp=share_link).
+An alternative option is to download the plugin with pre-installed language models. You can find the latest versions of the plugin with included language models [here](https://drive.google.com/drive/folders/1cyM9EQI4f-Qt4tnEwGUW9ah5AuUD1cXP?usp=share_link).
 
 ## Selecting and packaging models
 
