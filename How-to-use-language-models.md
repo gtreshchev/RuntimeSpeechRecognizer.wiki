@@ -7,7 +7,7 @@ https://ggml.ggerganov.com
 
 ## Selecting and packaging models
 
-To select and package a specific language model with your project, go to the plugin's settings in the Editor and choose the desired model size and language (either multilingual or English-only). The Editor will then generate a language model asset, located at "Content / RuntimeSpeechRecognizer / LanguageModel.uasset", which will be packaged with your project. If you no longer need the plugin, you can delete this asset manually.
+To select and package a specific language model with your project, go to the plugin's settings in the Editor and choose the desired model size and language (either multilingual or English-only). The Editor will then generate a language model asset, located at **"Content / RuntimeSpeechRecognizer / LanguageModel.uasset"**, which will be packaged with your project. If you no longer need the plugin, you can delete this asset manually.
 
 ![](https://github.com/gtreshchev/RuntimeSpeechRecognizer/raw/main/Resources/Documentation/plugin_settings.jpg)
 
