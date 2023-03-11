@@ -1,9 +1,9 @@
 The Runtime Speech Recognizer plugin is designed to recognize words from incoming audio data. To use the plugin, follow these steps:
 
-### Editor side:
+### Editor side
 1. Download and select the appropriate language model for your project as described [here](https://github.com/gtreshchev/RuntimeSpeechRecognizer/wiki/How-to-use-language-models).
 
-### Runtime side:
+### Runtime side
 1. Create a Speech Recognizer and set the necessary parameters.
 2. Bind to the needed delegates (**OnRecognitionFinished**, **OnRecognizedTextSegment** and **OnRecognitionError**).
 3. Start the speech recognizer.
