@@ -10,11 +10,9 @@ The Runtime Speech Recognizer plugin is designed to recognize words from incomin
 4. Process audio data and wait for results from the delegates.
 5. Stop the speech recognizer when not needed (e.g. after the **OnRecognitionFinished** broadcast).
 
-The plugin can automatically translate the incoming language to english, if this is supported by the selected language model.
-
 The plugin supports incoming audio in the floating point 32-bit interleaved PCM format. While it works well with the [Runtime Audio Importer](https://github.com/gtreshchev/RuntimeAudioImporter), it doesn't directly depend on it. The plugin can also automatically translate incoming language to English if supported by the selected language model.
 
-The plugin supports both streaming and non-streaming audio data recognition. To adjust recognition parameters for your use case, call `SetStreamingDefaults` or `SetNonStreamingDefaults`. You can also manually set individual parameters used in the speech recognizer, such as the number of threads, step size, and whether to use past transcription. For the full list of parameters, refer to the [Recognition parameter list](https://github.com/gtreshchev/RuntimeSpeechRecognizer/wiki/Recognition-parameter-list)
+The plugin supports both streaming and non-streaming audio data recognition. To adjust recognition parameters for your use case, call `SetStreamingDefaults` or `SetNonStreamingDefaults`. You can also manually set individual parameters used in the speech recognizer, such as the number of threads, step size, and whether to use past transcription. For the full list of parameters, refer to the [Recognition parameter list](https://github.com/gtreshchev/RuntimeSpeechRecognizer/wiki/Recognition-parameter-list).
 
 
 ## Examples
