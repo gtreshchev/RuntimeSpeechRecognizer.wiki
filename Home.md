@@ -9,4 +9,4 @@ There're two ways to install the plugin:
 
 
 ## Basic description
-This plugin provides real-time speech recognition using advanced algorithms based on whisper.cpp library. It matches incoming audio data, provided as a stream or unified input, against pre-trained language models in ggml format.
+This plugin provides real-time speech recognition using advanced algorithms based on whisper.cpp library. It matches incoming audio data, provided as a stream or non-stream input, against pre-trained language models.
