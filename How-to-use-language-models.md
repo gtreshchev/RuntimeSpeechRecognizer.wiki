@@ -1,9 +1,11 @@
 ## Important information
-If you have downloaded the plugin from sources, you must download all language model files manually and place them in the **"Plugins / RuntimeSpeechRecognizer / Content"** directory ([here](https://github.com/gtreshchev/RuntimeSpeechRecognizer/tree/main/Content), where the README.md file is located). Currently, they can be found at the following locations:
+If you have downloaded the plugin from sources, you should download all language model files manually and place them in the **"Plugins / RuntimeSpeechRecognizer / Content"** directory ([here](https://github.com/gtreshchev/RuntimeSpeechRecognizer/tree/main/Content), where the README.md file is located). Currently, they can be found at the following locations:
 
 https://huggingface.co/datasets/ggerganov/whisper.cpp
 
 https://ggml.ggerganov.com
+
+Alternatively, you can download the plugin with pre-installed language models. Up-to-date links can be found [here](https://github.com/gtreshchev/RuntimeSpeechRecognizer/releases/).
 
 ## Selecting and packaging models
 
