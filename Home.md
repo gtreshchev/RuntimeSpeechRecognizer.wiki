@@ -1,0 +1,12 @@
+![Runtime Speech Recognizer Documentation](https://github.com/gtreshchev/RuntimeSpeechRecognizer/raw/main/Resources/Documentation/banner.jpg)
+
+Runtime Speech Recognizer is an open-source plugin that enables real-time, offline speech recognition. Based on Whisper OpenAI technology and supports multiple language models pre-selected in the plugin's settings.
+
+## How to install
+There're two ways to install the plugin:
+1. [Through the marketplace (in progress)](https://www.unrealengine.com/marketplace/product/2b33311abdb048819664a6cfe0bbd90d).
+2. Manual installation. Select and download [the release](https://github.com/gtreshchev/RuntimeSpeechRecognizer/releases) for the required engine version, extract the archive into your plugins project folder to get the following path: **"[ProjectName] / Plugins / RuntimeSpeechRecognizer"**. Then download the language models by following this [page](https://github.com/gtreshchev/RuntimeSpeechRecognizer/wiki/How-to-use-the-plugin).
+
+
+## Basic description
+This plugin provides real-time speech recognition using advanced algorithms based on whisper.cpp library. It matches incoming audio data, provided as a stream or unified input, against pre-trained language models in ggml format.
