@@ -5,7 +5,7 @@ https://huggingface.co/datasets/ggerganov/whisper.cpp
 
 https://ggml.ggerganov.com
 
-Alternatively, you can download the plugin with pre-installed language models. Up-to-date links can be found [here](https://github.com/gtreshchev/RuntimeSpeechRecognizer/releases/).
+Alternatively, you can download the plugin with pre-installed language models. Up-to-date links can be found [here](https://drive.google.com/drive/folders/1cyM9EQI4f-Qt4tnEwGUW9ah5AuUD1cXP?usp=share_link).
 
 ## Selecting and packaging models
 
