@@ -27,3 +27,7 @@ This example captures audio data from the microphone as a stream using the Captu
 This example imports audio data to the Imported sound wave and recognizes the full audio data once it has been imported.
 
 ![](https://github.com/gtreshchev/RuntimeSpeechRecognizer/raw/main/Resources/Documentation/nonstreaming_full_example.jpg)
+
+## Troubleshooting
+
+When switching to an older version of the engine, you need to delete the file located at the specified address in your project **"Content / RuntimeSpeechRecognizer / LanguageModel.uasset"** each time.
