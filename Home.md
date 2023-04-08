@@ -4,7 +4,7 @@ Runtime Speech Recognizer is an open-source plugin that enables real-time, offli
 
 ## How to install
 There're two ways to install the plugin:
-1. [Through the marketplace (in progress)](https://www.unrealengine.com/marketplace/product/2b33311abdb048819664a6cfe0bbd90d).
+1. [Through the marketplace](https://www.unrealengine.com/marketplace/product/2b33311abdb048819664a6cfe0bbd90d).
 2. Manual installation. Select and download [the release](https://github.com/gtreshchev/RuntimeSpeechRecognizer/releases) for the required engine version, extract the archive into your plugins project folder to get the following path: **"[ProjectName] / Plugins / RuntimeSpeechRecognizer"**. Then download the language models by following [this page](https://github.com/gtreshchev/RuntimeSpeechRecognizer/wiki/2.-How-to-use-language-models) if needed.
 
 
