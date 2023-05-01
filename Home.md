@@ -12,6 +12,3 @@ There're two ways to install the plugin:
 
 ## Basic description
 This plugin provides real-time speech recognition using advanced algorithms based on [whisper.cpp](https://github.com/ggerganov/whisper.cpp) library. It matches incoming audio data, provided as a stream or non-stream input, against pre-trained language models.
-
-## Troubleshooting
-Sometimes it's necessary to manually add the language model located in `Content/RuntimeSpeechRecognizer` in your project folder to `Additional Asset Directories To Cook` (which is `DirectoriesToAlwaysCook` in C++). The added path should be `Game/RuntimeSpeechRecognizer`. P.S. This issue will be resolved to handle automatically at some point.
